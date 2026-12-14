@@ -1,0 +1,33 @@
+name: Telecom Cutover Validator CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify-resilience-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run Deterministic Unit Tests
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Verify Sample Batch Drift Detection
+        run: |
+          set +e
+          python3 validator/cutover_validator.py samples/migration_batch_sample.json
+          EXIT_CODE=$?
+          if [ $EXIT_CODE -ne 1 ]; then
+            echo "Expected drift block exit code 1, got $EXIT_CODE"
+            exit 1
+          fi
+          echo "Drift gate verified successfully."
