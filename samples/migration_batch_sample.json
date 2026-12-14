@@ -1,0 +1,62 @@
+json
+{
+  "batch_id": "TEL-MIG-2026-001",
+  "source_environment": "OnPrem-Legacy-Core-East",
+  "target_environment": "GCP-CloudNative-MultiRegion",
+  "legacy_records": [
+    {
+      "subscriber_id": "SUB-1001",
+      "portability_lrn": "703-555-0191",
+      "routing_gateway": "GW-EAST-01",
+      "account_status": "ACTIVE"
+    },
+    {
+      "subscriber_id": "SUB-1002",
+      "portability_lrn": "571-555-0144",
+      "routing_gateway": "GW-EAST-01",
+      "account_status": "ACTIVE"
+    },
+    {
+      "subscriber_id": "SUB-1003",
+      "portability_lrn": "202-555-0188",
+      "routing_gateway": "GW-EAST-01",
+      "account_status": "ACTIVE"
+    },
+    {
+      "subscriber_id": "SUB-1004",
+      "portability_lrn": "301-555-0122",
+      "routing_gateway": "GW-SOUTH-02",
+      "account_status": "SUSPENDED"
+    }
+  ],
+  "cloud_records": [
+    {
+      "subscriber_id": "SUB-1001",
+      "portability_lrn": "703-555-0191",
+      "routing_gateway": "GW-EAST-01",
+      "account_status": "ACTIVE",
+      "cpni_masked": true
+    },
+    {
+      "subscriber_id": "SUB-1002",
+      "portability_lrn": "571-555-0144",
+      "routing_gateway": "GW-EAST-01",
+      "account_status": "ACTIVE",
+      "cpni_masked": true
+    },
+    {
+      "subscriber_id": "SUB-1003",
+      "portability_lrn": "202-555-0188",
+      "routing_gateway": "GW-WEST-02",
+      "account_status": "ACTIVE",
+      "cpni_masked": true
+    },
+    {
+      "subscriber_id": "SUB-1004",
+      "portability_lrn": "301-555-0122",
+      "routing_gateway": "GW-SOUTH-02",
+      "account_status": "SUSPENDED",
+      "cpni_masked": true
+    }
+  ]
+}
