@@ -6,6 +6,8 @@ Vendor-agnostic reference architecture and zero-downtime data validation toolkit
 [![License](https://shields.io)](https://opensource.org)
 [![Sector](https://shields.io)]()
 [![Release](https://shields.io)]()
+[![CI Verification](https://github.com)]()
+
 
 ## 1. Problem Statement & National Importance
 U.S. telecommunications networks are a federally designated **Critical Infrastructure** sector. As regional carriers, clearinghouse operators, and enterprise service providers migrate decades-old legacy routing, billing, and subscriber workloads to cloud-native environments (GCP/AWS), unverified schema transformations and manual cutover checks frequently cause **service disruptions, data drift, and regulatory compliance failures** (PCI-DSS, SOX, CPNI).
