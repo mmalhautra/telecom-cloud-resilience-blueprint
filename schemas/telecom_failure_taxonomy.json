@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0.0",
+  "domain": "telecom_cloud_resilience",
+  "failure_modes": [
+    {
+      "rule_id": "RULE-TEL-001",
+      "code": "PACKET_LOSS_DEGRADATION",
+      "severity": "CRITICAL",
+      "metric": "packet_loss_pct",
+      "operator": "gt",
+      "threshold": 15.0,
+      "remediation": "DRAIN_REGION_TRAFFIC"
+    },
+    {
+      "rule_id": "RULE-TEL-002",
+      "code": "BGP_ROUTE_FLAP_STORM",
+      "severity": "HIGH",
+      "metric": "bgp_updates_per_min",
+      "operator": "gt",
+      "threshold": 50,
+      "remediation": "DAMPEN_BGP_PEER"
+    },
+    {
+      "rule_id": "RULE-TEL-003",
+      "code": "CONTROL_PLANE_SATURATION",
+      "severity": "HIGH",
+      "metric": "queue_depth",
+      "operator": "gt",
+      "threshold": 5000,
+      "remediation": "TRIP_CIRCUIT_BREAKER"
+    }
+  ]
+}
