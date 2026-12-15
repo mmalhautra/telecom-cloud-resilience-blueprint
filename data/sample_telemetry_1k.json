@@ -1,0 +1,8002 @@
+[
+  {
+    "event_id": "TEL-00000",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.85,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 557,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00001",
+    "region": "us-east-1",
+    "packet_loss_pct": 35.62,
+    "bgp_updates_per_min": 124,
+    "queue_depth": 5912,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00002",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.07,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 576,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00003",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.4,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 959,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00004",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.7,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 113,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00005",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.75,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 669,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00006",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.26,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 298,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00007",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.51,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 188,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00008",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.31,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 875,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00009",
+    "region": "us-west-2",
+    "packet_loss_pct": 40.05,
+    "bgp_updates_per_min": 134,
+    "queue_depth": 8162,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00010",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.17,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 566,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00011",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.14,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 306,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00012",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.59,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 433,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00013",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.68,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 246,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00014",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.34,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 434,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00015",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.47,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 549,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00016",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.57,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 746,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00017",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.53,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 744,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00018",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.99,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 1039,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00019",
+    "region": "us-east-1",
+    "packet_loss_pct": 23.15,
+    "bgp_updates_per_min": 126,
+    "queue_depth": 7352,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00020",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.24,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 841,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00021",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.27,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 196,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00022",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.57,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 964,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00023",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.95,
+    "bgp_updates_per_min": 8,
+    "queue_depth": 1183,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00024",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.15,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 334,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00025",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.88,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 796,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00026",
+    "region": "us-west-2",
+    "packet_loss_pct": 20.59,
+    "bgp_updates_per_min": 55,
+    "queue_depth": 7357,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00027",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.27,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 711,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00028",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.52,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 865,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00029",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.38,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 1186,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00030",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.81,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 329,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00031",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.6,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 261,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00032",
+    "region": "us-west-2",
+    "packet_loss_pct": 39.66,
+    "bgp_updates_per_min": 123,
+    "queue_depth": 6230,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00033",
+    "region": "us-west-2",
+    "packet_loss_pct": 43.46,
+    "bgp_updates_per_min": 76,
+    "queue_depth": 7371,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00034",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.06,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 511,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00035",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.49,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 864,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00036",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.13,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 560,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00037",
+    "region": "us-east-1",
+    "packet_loss_pct": 33.06,
+    "bgp_updates_per_min": 84,
+    "queue_depth": 7004,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00038",
+    "region": "us-central-1",
+    "packet_loss_pct": 34.3,
+    "bgp_updates_per_min": 84,
+    "queue_depth": 5752,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00039",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.18,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 670,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00040",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.35,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 1068,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00041",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.02,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 293,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00042",
+    "region": "us-west-2",
+    "packet_loss_pct": 26.27,
+    "bgp_updates_per_min": 107,
+    "queue_depth": 9025,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00043",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.68,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 301,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00044",
+    "region": "us-central-1",
+    "packet_loss_pct": 25.84,
+    "bgp_updates_per_min": 68,
+    "queue_depth": 7236,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00045",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.12,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 475,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00046",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.19,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 1007,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00047",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.24,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 130,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00048",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.42,
+    "bgp_updates_per_min": 8,
+    "queue_depth": 1085,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00049",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.26,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 876,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00050",
+    "region": "us-west-2",
+    "packet_loss_pct": 23.69,
+    "bgp_updates_per_min": 113,
+    "queue_depth": 7536,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00051",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.49,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 1096,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00052",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.54,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 224,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00053",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.13,
+    "bgp_updates_per_min": 8,
+    "queue_depth": 1129,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00054",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.39,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 264,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00055",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.49,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 581,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00056",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.62,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 181,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00057",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.64,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 1170,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00058",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.51,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 743,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00059",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.33,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 714,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00060",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.02,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 304,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00061",
+    "region": "us-east-1",
+    "packet_loss_pct": 30.67,
+    "bgp_updates_per_min": 71,
+    "queue_depth": 8059,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00062",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.92,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 997,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00063",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.76,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 1183,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00064",
+    "region": "us-central-1",
+    "packet_loss_pct": 24.68,
+    "bgp_updates_per_min": 139,
+    "queue_depth": 6048,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00065",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.66,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 319,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00066",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.68,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 531,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00067",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.72,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 640,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00068",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.26,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 204,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00069",
+    "region": "us-west-2",
+    "packet_loss_pct": 40.05,
+    "bgp_updates_per_min": 60,
+    "queue_depth": 5229,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00070",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.59,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 430,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00071",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.76,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 119,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00072",
+    "region": "us-central-1",
+    "packet_loss_pct": 42.21,
+    "bgp_updates_per_min": 124,
+    "queue_depth": 5495,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00073",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.38,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 361,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00074",
+    "region": "us-west-2",
+    "packet_loss_pct": 42.07,
+    "bgp_updates_per_min": 60,
+    "queue_depth": 8131,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00075",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.67,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 932,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00076",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.39,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 584,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00077",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.2,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 467,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00078",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.96,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 608,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00079",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.27,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 179,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00080",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.5,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 1042,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00081",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.56,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 495,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00082",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.16,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 671,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00083",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.0,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 1198,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00084",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.29,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 465,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00085",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.1,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 989,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00086",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.09,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 336,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00087",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.48,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 993,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00088",
+    "region": "us-central-1",
+    "packet_loss_pct": 35.92,
+    "bgp_updates_per_min": 140,
+    "queue_depth": 6814,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00089",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.37,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 776,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00090",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.12,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 715,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00091",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.02,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 705,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00092",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.05,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 456,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00093",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.02,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 100,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00094",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.07,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 759,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00095",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.69,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 1069,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00096",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.42,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 681,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00097",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.55,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 581,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00098",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.02,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 150,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00099",
+    "region": "us-west-2",
+    "packet_loss_pct": 33.73,
+    "bgp_updates_per_min": 64,
+    "queue_depth": 8930,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00100",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.44,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 886,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00101",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.37,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 111,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00102",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.95,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 460,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00103",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.29,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 610,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00104",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.14,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 1051,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00105",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.49,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 1006,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00106",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.23,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 1013,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00107",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.15,
+    "bgp_updates_per_min": 8,
+    "queue_depth": 630,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00108",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.69,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 1167,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00109",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.69,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 685,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00110",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.8,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 265,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00111",
+    "region": "us-east-1",
+    "packet_loss_pct": 27.11,
+    "bgp_updates_per_min": 74,
+    "queue_depth": 6952,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00112",
+    "region": "us-west-2",
+    "packet_loss_pct": 25.6,
+    "bgp_updates_per_min": 114,
+    "queue_depth": 8606,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00113",
+    "region": "us-west-2",
+    "packet_loss_pct": 27.29,
+    "bgp_updates_per_min": 129,
+    "queue_depth": 5360,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00114",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.95,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 820,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00115",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.13,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 958,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00116",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.37,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 551,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00117",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.09,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 896,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00118",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.0,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 438,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00119",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.45,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 155,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00120",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.41,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 271,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00121",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.17,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 202,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00122",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.53,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 791,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00123",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.7,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 963,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00124",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.18,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 206,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00125",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.56,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 182,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00126",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.5,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 412,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00127",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.67,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 546,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00128",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.92,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 334,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00129",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.41,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 152,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00130",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.69,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 912,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00131",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.19,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 597,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00132",
+    "region": "us-west-2",
+    "packet_loss_pct": 40.66,
+    "bgp_updates_per_min": 131,
+    "queue_depth": 6191,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00133",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.96,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 1191,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00134",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.17,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 798,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00135",
+    "region": "us-west-2",
+    "packet_loss_pct": 39.85,
+    "bgp_updates_per_min": 68,
+    "queue_depth": 8751,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00136",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.23,
+    "bgp_updates_per_min": 8,
+    "queue_depth": 413,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00137",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.3,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 653,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00138",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.94,
+    "bgp_updates_per_min": 8,
+    "queue_depth": 992,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00139",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.67,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 602,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00140",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.7,
+    "bgp_updates_per_min": 8,
+    "queue_depth": 599,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00141",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.53,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 788,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00142",
+    "region": "us-west-2",
+    "packet_loss_pct": 21.27,
+    "bgp_updates_per_min": 82,
+    "queue_depth": 8106,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00143",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.7,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 665,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00144",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.37,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 594,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00145",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.39,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 1075,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00146",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.12,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 290,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00147",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.73,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 855,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00148",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.86,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 777,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00149",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.68,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 572,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00150",
+    "region": "us-east-1",
+    "packet_loss_pct": 25.15,
+    "bgp_updates_per_min": 123,
+    "queue_depth": 6716,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00151",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.21,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 1174,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00152",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.08,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 565,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00153",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.04,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 359,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00154",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.38,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 358,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00155",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.26,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 682,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00156",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.85,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 617,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00157",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.29,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 920,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00158",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.57,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 410,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00159",
+    "region": "us-central-1",
+    "packet_loss_pct": 43.52,
+    "bgp_updates_per_min": 65,
+    "queue_depth": 7233,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00160",
+    "region": "us-west-2",
+    "packet_loss_pct": 33.58,
+    "bgp_updates_per_min": 134,
+    "queue_depth": 7048,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00161",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.13,
+    "bgp_updates_per_min": 8,
+    "queue_depth": 708,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00162",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.76,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 223,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00163",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.25,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 525,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00164",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.65,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 591,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00165",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.39,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 1022,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00166",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.73,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 690,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00167",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.15,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 578,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00168",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.47,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 505,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00169",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.56,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 644,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00170",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.15,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 729,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00171",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.3,
+    "bgp_updates_per_min": 8,
+    "queue_depth": 354,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00172",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.75,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 1124,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00173",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.2,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 984,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00174",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.63,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 568,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00175",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.47,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 651,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00176",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.18,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 1005,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00177",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.49,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 1107,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00178",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.87,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 757,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00179",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.82,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 1114,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00180",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.03,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 175,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00181",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.63,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 927,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00182",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.64,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 1046,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00183",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.3,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 1120,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00184",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.51,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 368,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00185",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.2,
+    "bgp_updates_per_min": 8,
+    "queue_depth": 348,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00186",
+    "region": "us-central-1",
+    "packet_loss_pct": 33.66,
+    "bgp_updates_per_min": 85,
+    "queue_depth": 6497,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00187",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.38,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 560,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00188",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.15,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 415,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00189",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.73,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 659,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00190",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.45,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 1035,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00191",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.48,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 1140,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00192",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.16,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 949,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00193",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.67,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 679,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00194",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.45,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 1102,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00195",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.35,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 780,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00196",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.94,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 759,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00197",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.6,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 578,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00198",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.11,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 1068,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00199",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.97,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 411,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00200",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.32,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 779,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00201",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.25,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 1035,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00202",
+    "region": "us-east-1",
+    "packet_loss_pct": 27.89,
+    "bgp_updates_per_min": 138,
+    "queue_depth": 6464,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00203",
+    "region": "us-west-2",
+    "packet_loss_pct": 25.82,
+    "bgp_updates_per_min": 105,
+    "queue_depth": 5857,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00204",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.15,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 748,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00205",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.18,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 240,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00206",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.3,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 285,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00207",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.9,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 305,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00208",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.75,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 194,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00209",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.73,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 982,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00210",
+    "region": "us-central-1",
+    "packet_loss_pct": 27.95,
+    "bgp_updates_per_min": 78,
+    "queue_depth": 6592,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00211",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.18,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 593,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00212",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.36,
+    "bgp_updates_per_min": 8,
+    "queue_depth": 620,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00213",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.02,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 1052,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00214",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.37,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 1004,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00215",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.75,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 612,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00216",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.5,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 1089,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00217",
+    "region": "us-west-2",
+    "packet_loss_pct": 32.59,
+    "bgp_updates_per_min": 128,
+    "queue_depth": 7623,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00218",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.05,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 910,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00219",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.16,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 200,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00220",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.24,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 686,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00221",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.52,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 548,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00222",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.63,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 380,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00223",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.62,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 1002,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00224",
+    "region": "us-west-2",
+    "packet_loss_pct": 37.24,
+    "bgp_updates_per_min": 66,
+    "queue_depth": 7617,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00225",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.44,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 849,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00226",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.08,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 1086,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00227",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.87,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 335,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00228",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.35,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 913,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00229",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.91,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 908,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00230",
+    "region": "us-central-1",
+    "packet_loss_pct": 19.58,
+    "bgp_updates_per_min": 102,
+    "queue_depth": 7347,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00231",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.35,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 578,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00232",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.21,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 771,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00233",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.62,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 1050,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00234",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.62,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 386,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00235",
+    "region": "us-east-1",
+    "packet_loss_pct": 24.83,
+    "bgp_updates_per_min": 118,
+    "queue_depth": 6151,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00236",
+    "region": "us-central-1",
+    "packet_loss_pct": 19.93,
+    "bgp_updates_per_min": 113,
+    "queue_depth": 8239,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00237",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.74,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 958,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00238",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.39,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 302,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00239",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.02,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 167,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00240",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.11,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 842,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00241",
+    "region": "us-central-1",
+    "packet_loss_pct": 26.65,
+    "bgp_updates_per_min": 137,
+    "queue_depth": 8138,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00242",
+    "region": "us-west-2",
+    "packet_loss_pct": 21.5,
+    "bgp_updates_per_min": 70,
+    "queue_depth": 8925,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00243",
+    "region": "us-east-1",
+    "packet_loss_pct": 34.61,
+    "bgp_updates_per_min": 131,
+    "queue_depth": 5374,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00244",
+    "region": "us-west-2",
+    "packet_loss_pct": 23.06,
+    "bgp_updates_per_min": 71,
+    "queue_depth": 6881,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00245",
+    "region": "us-central-1",
+    "packet_loss_pct": 22.01,
+    "bgp_updates_per_min": 82,
+    "queue_depth": 7108,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00246",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.97,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 105,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00247",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.47,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 613,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00248",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.65,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 369,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00249",
+    "region": "us-east-1",
+    "packet_loss_pct": 33.08,
+    "bgp_updates_per_min": 57,
+    "queue_depth": 6627,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00250",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.85,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 332,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00251",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.12,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 1151,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00252",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.26,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 188,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00253",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.3,
+    "bgp_updates_per_min": 8,
+    "queue_depth": 163,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00254",
+    "region": "us-west-2",
+    "packet_loss_pct": 40.57,
+    "bgp_updates_per_min": 109,
+    "queue_depth": 6084,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00255",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.18,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 759,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00256",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.32,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 765,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00257",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.33,
+    "bgp_updates_per_min": 8,
+    "queue_depth": 1135,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00258",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.98,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 540,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00259",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.03,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 1028,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00260",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.24,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 740,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00261",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.38,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 1071,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00262",
+    "region": "us-east-1",
+    "packet_loss_pct": 18.7,
+    "bgp_updates_per_min": 67,
+    "queue_depth": 8252,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00263",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.15,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 775,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00264",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.88,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 966,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00265",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.13,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 739,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00266",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.27,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 1087,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00267",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.88,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 852,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00268",
+    "region": "us-west-2",
+    "packet_loss_pct": 32.65,
+    "bgp_updates_per_min": 109,
+    "queue_depth": 5415,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00269",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.07,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 159,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00270",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.91,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 795,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00271",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.17,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 920,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00272",
+    "region": "us-central-1",
+    "packet_loss_pct": 34.36,
+    "bgp_updates_per_min": 58,
+    "queue_depth": 5951,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00273",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.94,
+    "bgp_updates_per_min": 8,
+    "queue_depth": 798,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00274",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.8,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 273,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00275",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.39,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 201,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00276",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.11,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 1094,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00277",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.68,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 1149,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00278",
+    "region": "us-west-2",
+    "packet_loss_pct": 19.22,
+    "bgp_updates_per_min": 130,
+    "queue_depth": 9186,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00279",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.11,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 212,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00280",
+    "region": "us-west-2",
+    "packet_loss_pct": 43.41,
+    "bgp_updates_per_min": 72,
+    "queue_depth": 7293,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00281",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.02,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 981,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00282",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.33,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 1124,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00283",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.02,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 913,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00284",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.09,
+    "bgp_updates_per_min": 8,
+    "queue_depth": 259,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00285",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.07,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 955,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00286",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.05,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 451,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00287",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.15,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 841,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00288",
+    "region": "us-east-1",
+    "packet_loss_pct": 23.06,
+    "bgp_updates_per_min": 130,
+    "queue_depth": 8480,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00289",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.18,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 795,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00290",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.19,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 333,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00291",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.26,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 819,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00292",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.04,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 310,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00293",
+    "region": "us-east-1",
+    "packet_loss_pct": 21.03,
+    "bgp_updates_per_min": 74,
+    "queue_depth": 5817,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00294",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.24,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 1019,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00295",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.61,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 761,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00296",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.79,
+    "bgp_updates_per_min": 8,
+    "queue_depth": 239,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00297",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.76,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 215,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00298",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.78,
+    "bgp_updates_per_min": 8,
+    "queue_depth": 177,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00299",
+    "region": "us-west-2",
+    "packet_loss_pct": 18.23,
+    "bgp_updates_per_min": 66,
+    "queue_depth": 9353,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00300",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.39,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 184,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00301",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.63,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 1074,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00302",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.13,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 803,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00303",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.26,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 180,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00304",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.48,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 1170,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00305",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.93,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 893,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00306",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.7,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 785,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00307",
+    "region": "us-east-1",
+    "packet_loss_pct": 32.18,
+    "bgp_updates_per_min": 104,
+    "queue_depth": 7527,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00308",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.41,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 407,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00309",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.66,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 816,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00310",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.75,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 364,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00311",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.77,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 772,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00312",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.76,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 1178,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00313",
+    "region": "us-central-1",
+    "packet_loss_pct": 28.28,
+    "bgp_updates_per_min": 101,
+    "queue_depth": 5349,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00314",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.38,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 1095,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00315",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.39,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 307,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00316",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.09,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 1178,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00317",
+    "region": "us-west-2",
+    "packet_loss_pct": 41.42,
+    "bgp_updates_per_min": 134,
+    "queue_depth": 6273,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00318",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.41,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 439,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00319",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.03,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 586,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00320",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.71,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 1019,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00321",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.77,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 1060,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00322",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.92,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 1002,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00323",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.95,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 1180,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00324",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.04,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 383,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00325",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.6,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 860,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00326",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.78,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 355,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00327",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.68,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 1151,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00328",
+    "region": "us-west-2",
+    "packet_loss_pct": 18.66,
+    "bgp_updates_per_min": 83,
+    "queue_depth": 8895,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00329",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.04,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 1128,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00330",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.49,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 559,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00331",
+    "region": "us-east-1",
+    "packet_loss_pct": 40.34,
+    "bgp_updates_per_min": 138,
+    "queue_depth": 7946,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00332",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.1,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 1067,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00333",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.9,
+    "bgp_updates_per_min": 8,
+    "queue_depth": 1018,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00334",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.05,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 406,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00335",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.52,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 327,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00336",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.75,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 588,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00337",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.14,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 1123,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00338",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.58,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 595,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00339",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.07,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 822,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00340",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.47,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 275,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00341",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.17,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 1139,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00342",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.39,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 1062,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00343",
+    "region": "us-west-2",
+    "packet_loss_pct": 44.45,
+    "bgp_updates_per_min": 87,
+    "queue_depth": 5333,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00344",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.86,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 312,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00345",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.89,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 190,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00346",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.03,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 1051,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00347",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.58,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 376,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00348",
+    "region": "us-west-2",
+    "packet_loss_pct": 17.07,
+    "bgp_updates_per_min": 80,
+    "queue_depth": 5558,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00349",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.79,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 1155,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00350",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.18,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 491,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00351",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.16,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 659,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00352",
+    "region": "us-west-2",
+    "packet_loss_pct": 28.67,
+    "bgp_updates_per_min": 106,
+    "queue_depth": 8802,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00353",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.85,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 1116,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00354",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.31,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 646,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00355",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.06,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 469,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00356",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.26,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 705,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00357",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.79,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 1009,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00358",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.82,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 822,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00359",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.69,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 217,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00360",
+    "region": "us-central-1",
+    "packet_loss_pct": 27.78,
+    "bgp_updates_per_min": 120,
+    "queue_depth": 6510,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00361",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.12,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 997,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00362",
+    "region": "us-east-1",
+    "packet_loss_pct": 22.84,
+    "bgp_updates_per_min": 137,
+    "queue_depth": 8200,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00363",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.08,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 1021,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00364",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.11,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 381,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00365",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.79,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 611,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00366",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.84,
+    "bgp_updates_per_min": 8,
+    "queue_depth": 1160,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00367",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.29,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 633,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00368",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.49,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 1105,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00369",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.13,
+    "bgp_updates_per_min": 8,
+    "queue_depth": 453,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00370",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.49,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 754,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00371",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.16,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 694,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00372",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.78,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 456,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00373",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.56,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 384,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00374",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.07,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 855,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00375",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.32,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 276,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00376",
+    "region": "us-west-2",
+    "packet_loss_pct": 44.99,
+    "bgp_updates_per_min": 116,
+    "queue_depth": 8565,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00377",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.18,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 251,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00378",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.29,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 472,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00379",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.08,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 213,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00380",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.38,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 431,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00381",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.56,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 681,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00382",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.49,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 662,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00383",
+    "region": "us-west-2",
+    "packet_loss_pct": 33.82,
+    "bgp_updates_per_min": 66,
+    "queue_depth": 9317,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00384",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.35,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 450,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00385",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.26,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 184,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00386",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.2,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 642,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00387",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.04,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 162,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00388",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.36,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 718,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00389",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.02,
+    "bgp_updates_per_min": 8,
+    "queue_depth": 249,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00390",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.1,
+    "bgp_updates_per_min": 8,
+    "queue_depth": 1051,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00391",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.36,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 753,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00392",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.44,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 858,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00393",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.8,
+    "bgp_updates_per_min": 8,
+    "queue_depth": 350,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00394",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.35,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 694,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00395",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.05,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 427,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00396",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.8,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 426,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00397",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.17,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 731,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00398",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.36,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 1036,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00399",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.46,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 203,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00400",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.21,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 1063,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00401",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.12,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 374,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00402",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.91,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 849,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00403",
+    "region": "us-east-1",
+    "packet_loss_pct": 32.54,
+    "bgp_updates_per_min": 79,
+    "queue_depth": 8169,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00404",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.97,
+    "bgp_updates_per_min": 8,
+    "queue_depth": 672,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00405",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.7,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 363,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00406",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.93,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 848,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00407",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.51,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 1124,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00408",
+    "region": "us-east-1",
+    "packet_loss_pct": 19.97,
+    "bgp_updates_per_min": 97,
+    "queue_depth": 9080,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00409",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.52,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 386,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00410",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.8,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 712,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00411",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.07,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 1103,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00412",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.19,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 854,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00413",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.45,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 730,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00414",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.18,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 154,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00415",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.42,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 566,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00416",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.2,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 878,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00417",
+    "region": "us-central-1",
+    "packet_loss_pct": 23.02,
+    "bgp_updates_per_min": 128,
+    "queue_depth": 6100,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00418",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.78,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 945,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00419",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.25,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 1065,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00420",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.82,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 382,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00421",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.81,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 1079,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00422",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.39,
+    "bgp_updates_per_min": 8,
+    "queue_depth": 1191,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00423",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.69,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 641,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00424",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.39,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 711,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00425",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.93,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 524,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00426",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.79,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 660,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00427",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.69,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 908,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00428",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.73,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 261,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00429",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.64,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 1081,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00430",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.68,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 656,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00431",
+    "region": "us-central-1",
+    "packet_loss_pct": 37.49,
+    "bgp_updates_per_min": 85,
+    "queue_depth": 7186,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00432",
+    "region": "us-central-1",
+    "packet_loss_pct": 22.54,
+    "bgp_updates_per_min": 84,
+    "queue_depth": 5630,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00433",
+    "region": "us-west-2",
+    "packet_loss_pct": 36.8,
+    "bgp_updates_per_min": 67,
+    "queue_depth": 6326,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00434",
+    "region": "us-central-1",
+    "packet_loss_pct": 44.36,
+    "bgp_updates_per_min": 75,
+    "queue_depth": 8533,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00435",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.19,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 688,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00436",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.15,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 283,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00437",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.34,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 176,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00438",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.04,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 460,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00439",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.49,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 1114,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00440",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.41,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 692,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00441",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.75,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 319,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00442",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.71,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 1173,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00443",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.13,
+    "bgp_updates_per_min": 8,
+    "queue_depth": 658,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00444",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.83,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 1039,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00445",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.47,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 790,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00446",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.69,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 459,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00447",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.24,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 975,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00448",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.0,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 478,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00449",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.81,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 113,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00450",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.12,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 775,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00451",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.43,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 836,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00452",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.67,
+    "bgp_updates_per_min": 8,
+    "queue_depth": 728,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00453",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.26,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 736,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00454",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.29,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 852,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00455",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.39,
+    "bgp_updates_per_min": 8,
+    "queue_depth": 413,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00456",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.93,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 1064,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00457",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.06,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 606,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00458",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.18,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 1176,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00459",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.9,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 329,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00460",
+    "region": "us-central-1",
+    "packet_loss_pct": 42.18,
+    "bgp_updates_per_min": 80,
+    "queue_depth": 6427,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00461",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.1,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 520,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00462",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.23,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 1012,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00463",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.33,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 1035,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00464",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.16,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 731,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00465",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.64,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 546,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00466",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.06,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 230,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00467",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.34,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 1066,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00468",
+    "region": "us-west-2",
+    "packet_loss_pct": 21.22,
+    "bgp_updates_per_min": 72,
+    "queue_depth": 8643,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00469",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.12,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 873,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00470",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.41,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 372,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00471",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.3,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 904,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00472",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.45,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 107,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00473",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.16,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 968,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00474",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.62,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 417,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00475",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.91,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 958,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00476",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.6,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 306,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00477",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.49,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 199,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00478",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.01,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 544,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00479",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.35,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 579,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00480",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.44,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 756,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00481",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.46,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 552,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00482",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.15,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 458,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00483",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.39,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 805,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00484",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.95,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 752,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00485",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.37,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 476,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00486",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.6,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 715,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00487",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.01,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 218,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00488",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.39,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 895,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00489",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.83,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 1021,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00490",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.34,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 490,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00491",
+    "region": "us-west-2",
+    "packet_loss_pct": 35.54,
+    "bgp_updates_per_min": 132,
+    "queue_depth": 5523,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00492",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.01,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 544,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00493",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.76,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 131,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00494",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.41,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 1080,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00495",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.51,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 912,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00496",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.8,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 879,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00497",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.9,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 836,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00498",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.17,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 1061,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00499",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.29,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 740,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00500",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.16,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 398,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00501",
+    "region": "us-central-1",
+    "packet_loss_pct": 43.11,
+    "bgp_updates_per_min": 129,
+    "queue_depth": 8620,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00502",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.82,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 603,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00503",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.36,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 627,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00504",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.42,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 1104,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00505",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.99,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 386,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00506",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.46,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 220,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00507",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.36,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 199,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00508",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.34,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 573,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00509",
+    "region": "us-east-1",
+    "packet_loss_pct": 16.27,
+    "bgp_updates_per_min": 119,
+    "queue_depth": 8935,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00510",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.59,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 1089,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00511",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.02,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 942,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00512",
+    "region": "us-central-1",
+    "packet_loss_pct": 36.94,
+    "bgp_updates_per_min": 123,
+    "queue_depth": 7548,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00513",
+    "region": "us-central-1",
+    "packet_loss_pct": 35.55,
+    "bgp_updates_per_min": 77,
+    "queue_depth": 6076,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00514",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.37,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 1178,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00515",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.67,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 261,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00516",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.15,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 562,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00517",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.63,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 164,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00518",
+    "region": "us-west-2",
+    "packet_loss_pct": 26.94,
+    "bgp_updates_per_min": 115,
+    "queue_depth": 5659,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00519",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.43,
+    "bgp_updates_per_min": 8,
+    "queue_depth": 988,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00520",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.41,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 295,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00521",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.57,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 1073,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00522",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.71,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 167,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00523",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.04,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 395,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00524",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.05,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 257,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00525",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.6,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 896,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00526",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.83,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 386,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00527",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.81,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 808,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00528",
+    "region": "us-west-2",
+    "packet_loss_pct": 22.73,
+    "bgp_updates_per_min": 64,
+    "queue_depth": 7990,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00529",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.39,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 768,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00530",
+    "region": "us-west-2",
+    "packet_loss_pct": 38.72,
+    "bgp_updates_per_min": 112,
+    "queue_depth": 9219,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00531",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.35,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 480,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00532",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.95,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 704,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00533",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.18,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 415,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00534",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.39,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 748,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00535",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.01,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 1010,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00536",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.26,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 483,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00537",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.39,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 311,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00538",
+    "region": "us-west-2",
+    "packet_loss_pct": 32.07,
+    "bgp_updates_per_min": 131,
+    "queue_depth": 7857,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00539",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.73,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 273,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00540",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.26,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 1167,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00541",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.42,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 716,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00542",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.16,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 665,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00543",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.96,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 615,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00544",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.56,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 500,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00545",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.76,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 780,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00546",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.01,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 1001,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00547",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.44,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 715,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00548",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.5,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 463,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00549",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.73,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 1105,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00550",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.81,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 904,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00551",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.5,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 468,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00552",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.07,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 1045,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00553",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.1,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 241,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00554",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.68,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 720,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00555",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.39,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 872,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00556",
+    "region": "us-central-1",
+    "packet_loss_pct": 29.9,
+    "bgp_updates_per_min": 106,
+    "queue_depth": 9350,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00557",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.05,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 836,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00558",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.48,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 274,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00559",
+    "region": "us-east-1",
+    "packet_loss_pct": 35.07,
+    "bgp_updates_per_min": 100,
+    "queue_depth": 6562,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00560",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.41,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 918,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00561",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.41,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 316,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00562",
+    "region": "us-west-2",
+    "packet_loss_pct": 22.44,
+    "bgp_updates_per_min": 121,
+    "queue_depth": 7010,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00563",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.16,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 1124,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00564",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.21,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 951,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00565",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.29,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 390,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00566",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.14,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 1167,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00567",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.24,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 1026,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00568",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.11,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 335,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00569",
+    "region": "us-west-2",
+    "packet_loss_pct": 34.79,
+    "bgp_updates_per_min": 76,
+    "queue_depth": 7198,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00570",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.4,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 973,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00571",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.99,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 477,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00572",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.08,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 504,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00573",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.97,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 539,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00574",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.02,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 308,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00575",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.47,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 503,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00576",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.68,
+    "bgp_updates_per_min": 8,
+    "queue_depth": 1180,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00577",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.49,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 903,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00578",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.88,
+    "bgp_updates_per_min": 8,
+    "queue_depth": 453,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00579",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.0,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 273,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00580",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.29,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 339,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00581",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.35,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 956,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00582",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.96,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 1096,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00583",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.3,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 454,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00584",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.72,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 744,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00585",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.13,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 119,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00586",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.04,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 1135,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00587",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.71,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 1009,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00588",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.41,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 551,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00589",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.56,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 444,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00590",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.86,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 1114,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00591",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.43,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 851,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00592",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.9,
+    "bgp_updates_per_min": 8,
+    "queue_depth": 547,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00593",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.84,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 606,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00594",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.12,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 278,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00595",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.94,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 529,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00596",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.72,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 976,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00597",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.96,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 523,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00598",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.88,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 444,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00599",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.73,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 647,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00600",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.46,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 295,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00601",
+    "region": "us-west-2",
+    "packet_loss_pct": 42.64,
+    "bgp_updates_per_min": 90,
+    "queue_depth": 6239,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00602",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.62,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 759,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00603",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.98,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 650,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00604",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.13,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 290,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00605",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.7,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 855,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00606",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.82,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 290,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00607",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.59,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 833,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00608",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.99,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 533,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00609",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.07,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 367,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00610",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.97,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 199,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00611",
+    "region": "us-central-1",
+    "packet_loss_pct": 38.73,
+    "bgp_updates_per_min": 113,
+    "queue_depth": 5333,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00612",
+    "region": "us-east-1",
+    "packet_loss_pct": 28.8,
+    "bgp_updates_per_min": 55,
+    "queue_depth": 8704,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00613",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.27,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 718,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00614",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.23,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 612,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00615",
+    "region": "us-central-1",
+    "packet_loss_pct": 42.21,
+    "bgp_updates_per_min": 76,
+    "queue_depth": 5624,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00616",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.81,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 579,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00617",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.76,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 537,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00618",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.48,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 1011,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00619",
+    "region": "us-central-1",
+    "packet_loss_pct": 25.96,
+    "bgp_updates_per_min": 70,
+    "queue_depth": 8659,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00620",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.18,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 282,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00621",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.26,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 712,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00622",
+    "region": "us-east-1",
+    "packet_loss_pct": 34.61,
+    "bgp_updates_per_min": 73,
+    "queue_depth": 5760,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00623",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.53,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 1001,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00624",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.57,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 943,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00625",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.15,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 305,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00626",
+    "region": "us-east-1",
+    "packet_loss_pct": 33.1,
+    "bgp_updates_per_min": 104,
+    "queue_depth": 8079,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00627",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.98,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 667,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00628",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.38,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 683,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00629",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.07,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 717,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00630",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.27,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 902,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00631",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.96,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 590,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00632",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.6,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 245,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00633",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.47,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 748,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00634",
+    "region": "us-central-1",
+    "packet_loss_pct": 28.21,
+    "bgp_updates_per_min": 124,
+    "queue_depth": 6615,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00635",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.04,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 128,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00636",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.31,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 915,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00637",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.78,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 950,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00638",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.21,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 412,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00639",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.2,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 516,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00640",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.34,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 235,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00641",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.82,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 588,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00642",
+    "region": "us-east-1",
+    "packet_loss_pct": 42.81,
+    "bgp_updates_per_min": 69,
+    "queue_depth": 8914,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00643",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.77,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 459,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00644",
+    "region": "us-central-1",
+    "packet_loss_pct": 19.98,
+    "bgp_updates_per_min": 56,
+    "queue_depth": 6542,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00645",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.31,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 630,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00646",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.87,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 650,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00647",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.93,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 786,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00648",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.31,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 257,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00649",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.9,
+    "bgp_updates_per_min": 8,
+    "queue_depth": 441,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00650",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.93,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 336,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00651",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.01,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 125,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00652",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.91,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 407,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00653",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.38,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 958,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00654",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.04,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 755,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00655",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.43,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 1128,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00656",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.45,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 1156,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00657",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.17,
+    "bgp_updates_per_min": 8,
+    "queue_depth": 678,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00658",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.82,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 1035,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00659",
+    "region": "us-east-1",
+    "packet_loss_pct": 24.46,
+    "bgp_updates_per_min": 93,
+    "queue_depth": 7187,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00660",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.43,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 500,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00661",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.9,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 408,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00662",
+    "region": "us-west-2",
+    "packet_loss_pct": 16.69,
+    "bgp_updates_per_min": 124,
+    "queue_depth": 8037,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00663",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.19,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 102,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00664",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.12,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 729,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00665",
+    "region": "us-central-1",
+    "packet_loss_pct": 44.51,
+    "bgp_updates_per_min": 108,
+    "queue_depth": 9230,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00666",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.78,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 189,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00667",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.03,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 862,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00668",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.21,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 1135,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00669",
+    "region": "us-west-2",
+    "packet_loss_pct": 18.17,
+    "bgp_updates_per_min": 127,
+    "queue_depth": 5710,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00670",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.59,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 745,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00671",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.75,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 768,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00672",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.58,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 378,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00673",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.27,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 436,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00674",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.02,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 833,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00675",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.13,
+    "bgp_updates_per_min": 8,
+    "queue_depth": 642,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00676",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.39,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 723,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00677",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.51,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 771,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00678",
+    "region": "us-central-1",
+    "packet_loss_pct": 23.2,
+    "bgp_updates_per_min": 100,
+    "queue_depth": 8446,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00679",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.75,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 456,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00680",
+    "region": "us-west-2",
+    "packet_loss_pct": 40.78,
+    "bgp_updates_per_min": 126,
+    "queue_depth": 7246,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00681",
+    "region": "us-east-1",
+    "packet_loss_pct": 39.31,
+    "bgp_updates_per_min": 72,
+    "queue_depth": 6194,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00682",
+    "region": "us-east-1",
+    "packet_loss_pct": 19.79,
+    "bgp_updates_per_min": 106,
+    "queue_depth": 8249,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00683",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.21,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 630,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00684",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.05,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 504,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00685",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.02,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 779,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00686",
+    "region": "us-west-2",
+    "packet_loss_pct": 17.47,
+    "bgp_updates_per_min": 128,
+    "queue_depth": 8748,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00687",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.24,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 973,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00688",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.27,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 673,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00689",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.09,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 603,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00690",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.03,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 1081,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00691",
+    "region": "us-west-2",
+    "packet_loss_pct": 27.11,
+    "bgp_updates_per_min": 108,
+    "queue_depth": 6833,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00692",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.62,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 139,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00693",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.9,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 1092,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00694",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.26,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 653,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00695",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.49,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 675,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00696",
+    "region": "us-west-2",
+    "packet_loss_pct": 31.35,
+    "bgp_updates_per_min": 129,
+    "queue_depth": 7106,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00697",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.62,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 645,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00698",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.14,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 895,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00699",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.44,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 751,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00700",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.9,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 157,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00701",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.37,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 391,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00702",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.09,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 1108,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00703",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.23,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 215,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00704",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.05,
+    "bgp_updates_per_min": 8,
+    "queue_depth": 101,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00705",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.5,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 797,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00706",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.15,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 390,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00707",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.15,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 865,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00708",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.99,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 789,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00709",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.44,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 994,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00710",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.62,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 830,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00711",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.04,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 728,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00712",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.32,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 103,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00713",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.98,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 166,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00714",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.3,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 552,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00715",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.34,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 778,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00716",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.87,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 443,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00717",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.05,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 787,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00718",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.52,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 238,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00719",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.8,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 890,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00720",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.42,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 947,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00721",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.88,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 307,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00722",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.63,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 561,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00723",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.0,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 703,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00724",
+    "region": "us-west-2",
+    "packet_loss_pct": 43.6,
+    "bgp_updates_per_min": 64,
+    "queue_depth": 8000,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00725",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.4,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 290,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00726",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.23,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 163,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00727",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.41,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 989,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00728",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.83,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 938,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00729",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.31,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 643,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00730",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.59,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 904,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00731",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.38,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 107,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00732",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.06,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 1083,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00733",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.52,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 697,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00734",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.11,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 914,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00735",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.66,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 893,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00736",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.92,
+    "bgp_updates_per_min": 8,
+    "queue_depth": 191,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00737",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.66,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 650,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00738",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.88,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 298,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00739",
+    "region": "us-west-2",
+    "packet_loss_pct": 39.44,
+    "bgp_updates_per_min": 107,
+    "queue_depth": 7063,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00740",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.05,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 1196,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00741",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.43,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 1075,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00742",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.26,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 171,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00743",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.0,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 401,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00744",
+    "region": "us-west-2",
+    "packet_loss_pct": 21.01,
+    "bgp_updates_per_min": 76,
+    "queue_depth": 6935,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00745",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.11,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 991,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00746",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.37,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 628,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00747",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.29,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 278,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00748",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.38,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 665,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00749",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.97,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 1170,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00750",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.04,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 305,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00751",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.95,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 685,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00752",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.19,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 884,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00753",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.52,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 452,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00754",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.55,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 922,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00755",
+    "region": "us-west-2",
+    "packet_loss_pct": 36.02,
+    "bgp_updates_per_min": 61,
+    "queue_depth": 9092,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00756",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.05,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 720,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00757",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.15,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 301,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00758",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.34,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 1007,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00759",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.67,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 282,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00760",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.28,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 1092,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00761",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.05,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 425,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00762",
+    "region": "us-central-1",
+    "packet_loss_pct": 30.7,
+    "bgp_updates_per_min": 72,
+    "queue_depth": 9494,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00763",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.43,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 511,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00764",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.08,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 838,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00765",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.92,
+    "bgp_updates_per_min": 8,
+    "queue_depth": 1134,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00766",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.7,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 862,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00767",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.44,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 1071,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00768",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.86,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 629,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00769",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.23,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 891,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00770",
+    "region": "us-central-1",
+    "packet_loss_pct": 38.62,
+    "bgp_updates_per_min": 82,
+    "queue_depth": 7013,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00771",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.52,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 938,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00772",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.02,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 370,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00773",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.0,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 616,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00774",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.78,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 663,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00775",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.13,
+    "bgp_updates_per_min": 8,
+    "queue_depth": 616,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00776",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.69,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 913,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00777",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.28,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 866,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00778",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.52,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 321,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00779",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.47,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 765,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00780",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.64,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 711,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00781",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.91,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 216,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00782",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.01,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 386,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00783",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.24,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 631,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00784",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.97,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 488,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00785",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.56,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 1074,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00786",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.9,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 448,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00787",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.45,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 1064,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00788",
+    "region": "us-west-2",
+    "packet_loss_pct": 37.03,
+    "bgp_updates_per_min": 126,
+    "queue_depth": 6699,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00789",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.64,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 827,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00790",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.05,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 778,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00791",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.74,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 341,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00792",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.46,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 245,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00793",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.25,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 881,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00794",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.14,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 408,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00795",
+    "region": "us-east-1",
+    "packet_loss_pct": 25.94,
+    "bgp_updates_per_min": 127,
+    "queue_depth": 8948,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00796",
+    "region": "us-central-1",
+    "packet_loss_pct": 21.23,
+    "bgp_updates_per_min": 65,
+    "queue_depth": 9194,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00797",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.78,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 109,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00798",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.9,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 424,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00799",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.32,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 979,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00800",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.96,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 1193,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00801",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.38,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 759,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00802",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.48,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 108,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00803",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.57,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 805,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00804",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.96,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 726,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00805",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.75,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 1033,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00806",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.31,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 374,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00807",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.9,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 437,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00808",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.05,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 368,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00809",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.47,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 352,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00810",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.98,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 623,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00811",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.12,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 321,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00812",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.12,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 953,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00813",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.37,
+    "bgp_updates_per_min": 8,
+    "queue_depth": 413,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00814",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.58,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 961,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00815",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.3,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 380,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00816",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.28,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 341,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00817",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.24,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 509,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00818",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.43,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 939,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00819",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.37,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 525,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00820",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.83,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 126,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00821",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.09,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 1111,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00822",
+    "region": "us-east-1",
+    "packet_loss_pct": 38.61,
+    "bgp_updates_per_min": 64,
+    "queue_depth": 6029,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00823",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.58,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 640,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00824",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.03,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 180,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00825",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.0,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 972,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00826",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.13,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 193,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00827",
+    "region": "us-east-1",
+    "packet_loss_pct": 35.24,
+    "bgp_updates_per_min": 76,
+    "queue_depth": 7892,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00828",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.39,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 290,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00829",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.46,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 919,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00830",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.09,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 1079,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00831",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.22,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 331,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00832",
+    "region": "us-central-1",
+    "packet_loss_pct": 17.7,
+    "bgp_updates_per_min": 75,
+    "queue_depth": 6049,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00833",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.21,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 997,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00834",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.95,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 159,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00835",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.43,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 1089,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00836",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.22,
+    "bgp_updates_per_min": 8,
+    "queue_depth": 194,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00837",
+    "region": "us-central-1",
+    "packet_loss_pct": 25.11,
+    "bgp_updates_per_min": 122,
+    "queue_depth": 7034,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00838",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.18,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 1171,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00839",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.24,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 609,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00840",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.69,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 404,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00841",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.23,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 211,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00842",
+    "region": "us-east-1",
+    "packet_loss_pct": 30.66,
+    "bgp_updates_per_min": 115,
+    "queue_depth": 9261,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00843",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.88,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 593,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00844",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.13,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 875,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00845",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.2,
+    "bgp_updates_per_min": 8,
+    "queue_depth": 1017,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00846",
+    "region": "us-west-2",
+    "packet_loss_pct": 28.96,
+    "bgp_updates_per_min": 70,
+    "queue_depth": 9274,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00847",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.26,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 173,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00848",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.06,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 723,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00849",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.52,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 1034,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00850",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.06,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 556,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00851",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.4,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 1068,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00852",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.79,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 299,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00853",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.01,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 697,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00854",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.76,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 436,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00855",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.86,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 319,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00856",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.47,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 904,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00857",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.79,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 948,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00858",
+    "region": "us-central-1",
+    "packet_loss_pct": 40.29,
+    "bgp_updates_per_min": 130,
+    "queue_depth": 6209,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00859",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.14,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 1132,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00860",
+    "region": "us-west-2",
+    "packet_loss_pct": 16.13,
+    "bgp_updates_per_min": 61,
+    "queue_depth": 8745,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00861",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.31,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 462,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00862",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.83,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 312,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00863",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.52,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 1132,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00864",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.45,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 608,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00865",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.43,
+    "bgp_updates_per_min": 8,
+    "queue_depth": 373,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00866",
+    "region": "us-central-1",
+    "packet_loss_pct": 36.3,
+    "bgp_updates_per_min": 120,
+    "queue_depth": 7648,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00867",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.15,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 545,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00868",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.79,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 807,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00869",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.45,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 464,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00870",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.59,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 336,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00871",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.2,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 954,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00872",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.71,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 965,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00873",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.27,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 397,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00874",
+    "region": "us-east-1",
+    "packet_loss_pct": 21.8,
+    "bgp_updates_per_min": 75,
+    "queue_depth": 7547,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00875",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.1,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 704,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00876",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.08,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 1026,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00877",
+    "region": "us-central-1",
+    "packet_loss_pct": 37.45,
+    "bgp_updates_per_min": 83,
+    "queue_depth": 8385,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00878",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.72,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 196,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00879",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.04,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 740,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00880",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.03,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 515,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00881",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.07,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 853,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00882",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.85,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 496,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00883",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.46,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 482,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00884",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.28,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 183,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00885",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.66,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 622,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00886",
+    "region": "us-west-2",
+    "packet_loss_pct": 36.58,
+    "bgp_updates_per_min": 74,
+    "queue_depth": 5527,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00887",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.49,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 716,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00888",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.38,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 750,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00889",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.3,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 1134,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00890",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.34,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 815,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00891",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.66,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 838,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00892",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.33,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 118,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00893",
+    "region": "us-west-2",
+    "packet_loss_pct": 28.92,
+    "bgp_updates_per_min": 137,
+    "queue_depth": 7197,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00894",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.21,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 332,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00895",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.81,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 1158,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00896",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.29,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 1012,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00897",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.25,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 756,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00898",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.42,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 1192,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00899",
+    "region": "us-east-1",
+    "packet_loss_pct": 22.11,
+    "bgp_updates_per_min": 135,
+    "queue_depth": 6946,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00900",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.09,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 991,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00901",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.87,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 148,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00902",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.09,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 211,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00903",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.4,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 566,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00904",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.97,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 928,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00905",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.97,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 1195,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00906",
+    "region": "us-central-1",
+    "packet_loss_pct": 33.93,
+    "bgp_updates_per_min": 129,
+    "queue_depth": 5572,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00907",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.89,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 317,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00908",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.75,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 676,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00909",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.95,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 163,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00910",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.55,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 900,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00911",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.74,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 395,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00912",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.62,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 389,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00913",
+    "region": "us-east-1",
+    "packet_loss_pct": 32.61,
+    "bgp_updates_per_min": 105,
+    "queue_depth": 5897,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00914",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.85,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 804,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00915",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.13,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 429,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00916",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.09,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 334,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00917",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.13,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 1044,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00918",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.73,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 613,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00919",
+    "region": "us-central-1",
+    "packet_loss_pct": 32.84,
+    "bgp_updates_per_min": 97,
+    "queue_depth": 8125,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00920",
+    "region": "us-central-1",
+    "packet_loss_pct": 22.8,
+    "bgp_updates_per_min": 91,
+    "queue_depth": 5771,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00921",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.21,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 726,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00922",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.41,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 747,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00923",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.01,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 553,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00924",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.09,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 836,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00925",
+    "region": "us-central-1",
+    "packet_loss_pct": 25.62,
+    "bgp_updates_per_min": 116,
+    "queue_depth": 8991,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00926",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.22,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 459,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00927",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.1,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 386,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00928",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.66,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 256,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00929",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.12,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 163,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00930",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.01,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 535,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00931",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.65,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 1066,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00932",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.91,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 695,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00933",
+    "region": "us-central-1",
+    "packet_loss_pct": 30.8,
+    "bgp_updates_per_min": 105,
+    "queue_depth": 8180,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00934",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.6,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 439,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00935",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.12,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 399,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00936",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.35,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 548,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00937",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.16,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 579,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00938",
+    "region": "us-east-1",
+    "packet_loss_pct": 31.02,
+    "bgp_updates_per_min": 101,
+    "queue_depth": 8379,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00939",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.2,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 763,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00940",
+    "region": "us-central-1",
+    "packet_loss_pct": 34.37,
+    "bgp_updates_per_min": 90,
+    "queue_depth": 7357,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00941",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.43,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 875,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00942",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.25,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 1158,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00943",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.29,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 806,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00944",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.22,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 1127,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00945",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.41,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 1153,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00946",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.38,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 841,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00947",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.65,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 776,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00948",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.69,
+    "bgp_updates_per_min": 8,
+    "queue_depth": 531,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00949",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.08,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 599,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00950",
+    "region": "us-central-1",
+    "packet_loss_pct": 33.18,
+    "bgp_updates_per_min": 72,
+    "queue_depth": 9399,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00951",
+    "region": "us-central-1",
+    "packet_loss_pct": 20.26,
+    "bgp_updates_per_min": 76,
+    "queue_depth": 7315,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00952",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.4,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 138,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00953",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.65,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 275,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00954",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.48,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 1086,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00955",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.5,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 472,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00956",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.66,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 801,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00957",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.48,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 874,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00958",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.04,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 1132,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00959",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.51,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 1074,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00960",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.1,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 1188,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00961",
+    "region": "us-east-1",
+    "packet_loss_pct": 0.23,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 366,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00962",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.07,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 983,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00963",
+    "region": "us-west-2",
+    "packet_loss_pct": 2.19,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 1185,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00964",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.97,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 817,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00965",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.27,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 300,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00966",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.19,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 271,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00967",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.02,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 111,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00968",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.44,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 1164,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00969",
+    "region": "us-central-1",
+    "packet_loss_pct": 21.96,
+    "bgp_updates_per_min": 95,
+    "queue_depth": 8549,
+    "expected_anomaly": true
+  },
+  {
+    "event_id": "TEL-00970",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.07,
+    "bgp_updates_per_min": 10,
+    "queue_depth": 619,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00971",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.06,
+    "bgp_updates_per_min": 6,
+    "queue_depth": 664,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00972",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.89,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 1088,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00973",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.39,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 728,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00974",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.0,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 343,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00975",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.96,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 305,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00976",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.97,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 206,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00977",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.01,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 397,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00978",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.09,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 638,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00979",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.52,
+    "bgp_updates_per_min": 12,
+    "queue_depth": 887,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00980",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.53,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 686,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00981",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.14,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 458,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00982",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.03,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 1161,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00983",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.96,
+    "bgp_updates_per_min": 9,
+    "queue_depth": 1156,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00984",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.42,
+    "bgp_updates_per_min": 1,
+    "queue_depth": 836,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00985",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.44,
+    "bgp_updates_per_min": 2,
+    "queue_depth": 665,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00986",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.67,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 510,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00987",
+    "region": "us-central-1",
+    "packet_loss_pct": 1.76,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 284,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00988",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.07,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 812,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00989",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.57,
+    "bgp_updates_per_min": 4,
+    "queue_depth": 1031,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00990",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.01,
+    "bgp_updates_per_min": 3,
+    "queue_depth": 933,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00991",
+    "region": "us-central-1",
+    "packet_loss_pct": 0.18,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 796,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00992",
+    "region": "us-central-1",
+    "packet_loss_pct": 2.39,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 612,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00993",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.41,
+    "bgp_updates_per_min": 13,
+    "queue_depth": 598,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00994",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.7,
+    "bgp_updates_per_min": 15,
+    "queue_depth": 156,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00995",
+    "region": "us-west-2",
+    "packet_loss_pct": 0.17,
+    "bgp_updates_per_min": 11,
+    "queue_depth": 551,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00996",
+    "region": "us-east-1",
+    "packet_loss_pct": 2.0,
+    "bgp_updates_per_min": 7,
+    "queue_depth": 823,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00997",
+    "region": "us-east-1",
+    "packet_loss_pct": 1.75,
+    "bgp_updates_per_min": 5,
+    "queue_depth": 608,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00998",
+    "region": "us-west-2",
+    "packet_loss_pct": 1.68,
+    "bgp_updates_per_min": 14,
+    "queue_depth": 800,
+    "expected_anomaly": false
+  },
+  {
+    "event_id": "TEL-00999",
+    "region": "us-east-1",
+    "packet_loss_pct": 29.82,
+    "bgp_updates_per_min": 100,
+    "queue_depth": 6990,
+    "expected_anomaly": true
+  }
+]
