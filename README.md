@@ -1,13 +1,11 @@
-[![Deterministic Verification CI](https://github.com/mmalhautra/telecom-cloud-resilience-blueprint/actions/workflows/ci.yml/badge.svg)](https://github.com/mmalhautra/telecom-cloud-resilience-blueprint/actions/workflows/ci.yml)
-
 # telecom-cloud-resilience-blueprint
 Vendor-agnostic reference architecture and zero-downtime data validation toolkit for critical telecommunications cloud migrations.
 
 # Critical Telecom Cloud Resilience & Zero-Downtime Cutover Blueprint
 
-[![License](https://shields.io)](https://opensource.org)
-[![Sector](https://shields.io)]()
-[![Release](https://shields.io)]()
+[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org)
+[![Sector](https://img.shields.io/badge/Sector-Critical_Telecom-navy.svg)]()
+[![Release](https://img.shields.io/badge/Release-v0.1.0-green.svg)]()
 [![CI Verification](https://github.com/mmalhautra/telecom-cloud-resilience-blueprint/actions/workflows/ci.yml/badge.svg)]()
 
 
