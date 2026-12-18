@@ -1,4 +1,4 @@
-[![Deterministic Verification CI](https://github.com)](https://github.com)
+[![Deterministic Verification CI](https://github.com/mmalhautra/telecom-cloud-resilience-blueprint/actions/workflows/ci.yml/badge.svg)](https://github.com/mmalhautra/telecom-cloud-resilience-blueprint/actions/workflows/ci.yml)
 
 # telecom-cloud-resilience-blueprint
 Vendor-agnostic reference architecture and zero-downtime data validation toolkit for critical telecommunications cloud migrations.
@@ -8,7 +8,7 @@ Vendor-agnostic reference architecture and zero-downtime data validation toolkit
 [![License](https://shields.io)](https://opensource.org)
 [![Sector](https://shields.io)]()
 [![Release](https://shields.io)]()
-[![CI Verification](https://github.com)]()
+[![CI Verification](https://github.com/mmalhautra/telecom-cloud-resilience-blueprint/actions/workflows/ci.yml/badge.svg)]()
 
 
 ## 1. Problem Statement & National Importance
@@ -56,7 +56,7 @@ This open-source repository provides a **vendor-agnostic reference architecture*
 Run the automated unit test suite and the 5,000-event empirical benchmark locally in 3 steps:
 
 ```bash
-git clone https://github.com && cd telecom-cloud-resilience-blueprint
+git clone https://github.com/mmalhautra/telecom-cloud-resilience-blueprint.git && cd telecom-cloud-resilience-blueprint
 python3 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt
 PYTHONPATH=. pytest -v && PYTHONPATH=. python3 scripts/run_benchmark.py
 ```
