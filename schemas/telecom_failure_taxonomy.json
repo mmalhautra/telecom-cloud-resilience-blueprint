@@ -28,6 +28,15 @@
       "operator": "gt",
       "threshold": 5000,
       "remediation": "TRIP_CIRCUIT_BREAKER"
+    },
+    {
+      "rule_id": "RULE-TEL-005",
+      "code": "DNS_TTL_CUTOVER_VIOLATION",
+      "severity": "HIGH",
+      "metric": "dns_ttl_sec",
+      "operator": "gt",
+      "threshold": 60,
+      "remediation": "BLOCK_DNS_CUTOVER"
     }
   ]
 }
