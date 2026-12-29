@@ -14,6 +14,7 @@ def generate_events(count: int = 1000, seed: int = 42) -> list[dict]:
             "packet_loss_pct": round(random.uniform(16.0, 45.0), 2) if is_anomaly else round(random.uniform(0.0, 2.5), 2),
             "bgp_updates_per_min": random.randint(55, 140) if is_anomaly else random.randint(1, 15),
             "queue_depth": random.randint(5200, 9500) if is_anomaly else random.randint(100, 1200),
+            "dns_ttl_sec": random.randint(120, 3600) if is_anomaly else random.randint(15, 60),
             "expected_anomaly": is_anomaly
         })
     return events
@@ -22,4 +23,4 @@ if __name__ == "__main__":
     Path("data").mkdir(exist_ok=True)
     payload = generate_events(1000)
     Path("data/sample_telemetry_1k.json").write_text(json.dumps(payload, indent=2))
-    print(f"Generated {len(payload)} telemetry records.")
+    print(f"Generated {len(payload)} telemetry records with DNS TTL metrics.")
